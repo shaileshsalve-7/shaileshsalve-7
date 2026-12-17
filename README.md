@@ -24,6 +24,6 @@
 
 ## Contact
 
-- Portfolio: [shaileshsalve.netlify.app](https://shaileshsalve.netlify.app/)
+- Portfolio: [shaileshsalve.netlify.app](https://shailesh-salve.netlify.app/)
 - LinkedIn: [linkedin.com/in/shailesh-salve](https://www.linkedin.com/in/shailesh-salve)
 - Email: shaileshsalve823@gmail.com
